@@ -16,7 +16,7 @@
     "posthog-js": "^1.368.1",
     "react": "^18",
     "react-dom": "^18",
-    "resend": "^6.9.4",
+    "resend": "^6.51.2",
     "tailwind-merge": "^3.5.0"
   },
   "devDependencies": {
